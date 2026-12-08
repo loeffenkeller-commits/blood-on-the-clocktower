@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "target": "ES2022", "module": "ESNext", "moduleResolution": "Bundler", "strict": true, "noEmit": true, "lib": ["ES2023", "DOM"], "skipLibCheck": true, "types": [] },
+  "files": ["cf.d.ts", "../src/index.ts", "../src/engine.ts", "../src/roles.ts"]
+}
